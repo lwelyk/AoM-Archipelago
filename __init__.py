@@ -801,7 +801,6 @@ def _compute_archaic_forbids(vanilla_god_id: int, assigned_god_id: int) -> list:
     return forbid
 
 class aomWorld(World):
-    web = aomWebWorld()
     """
     Age of Mythology Retold — Fall of the Trident Archipelago world.
 
@@ -810,6 +809,7 @@ class aomWorld(World):
     requirements. Beat scenarios to earn items and advance toward Atlantis.
     """
 
+    web = aomWebWorld()
     game = AOMR
     options_dataclass = AomOptions
     options: AomOptions
